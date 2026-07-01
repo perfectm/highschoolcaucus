@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Raw upstream cache — regenerate with `python3 generate_data.py`
+site/data/legislators-current.json
+
+# Python
+__pycache__/
+*.pyc

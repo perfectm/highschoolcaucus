@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Congressional High School Caucus</title>
+  <meta name="description" content="Enter the year you graduated high school and see which members of Congress have held their seats ever since." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://ballotpedia.org" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <p class="kicker">A civic project</p>
+      <h1>Congressional High School Caucus</h1>
+      <p class="tagline">
+        Enter the year you graduated high school. See every member of the House and
+        Senate who has held their seat continuously ever since &mdash; and a link to
+        each seat on Ballotpedia to help you find a primary challenger.
+      </p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="inspiration">
+      <p>
+        I&rsquo;m a father of two high schoolers. My hometown district, Connecticut&rsquo;s
+        3rd, has had the same representative since <em>I</em> was in high school. Incumbency
+        this durable isn&rsquo;t automatically bad &mdash; but it&rsquo;s worth seeing, plainly,
+        just how much of Congress has been in place your entire adult life.
+      </p>
+    </section>
+
+    <section class="controls" aria-label="Filters">
+      <div class="field field--year">
+        <label for="gradYear">Year you graduated high school</label>
+        <input type="number" id="gradYear" inputmode="numeric" placeholder="e.g. 1995" />
+      </div>
+      <div class="field">
+        <label for="chamberFilter">Chamber</label>
+        <select id="chamberFilter">
+          <option value="all">House &amp; Senate</option>
+          <option value="House">House only</option>
+          <option value="Senate">Senate only</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="stateFilter">State</label>
+        <select id="stateFilter"><option value="all">All states</option></select>
+      </div>
+      <div class="field">
+        <label for="sortBy">Sort by</label>
+        <select id="sortBy">
+          <option value="tenure">Longest serving first</option>
+          <option value="name">Name (A&ndash;Z)</option>
+          <option value="state">State</option>
+        </select>
+      </div>
+    </section>
+
+    <section id="summary" class="summary" aria-live="polite"></section>
+
+    <section id="resultsWrap" class="results-wrap" hidden>
+      <table class="results">
+        <thead>
+          <tr>
+            <th scope="col">Member</th>
+            <th scope="col">Party</th>
+            <th scope="col">Chamber</th>
+            <th scope="col">Seat</th>
+            <th scope="col" class="num">In office since</th>
+            <th scope="col" class="num">Years</th>
+            <th scope="col">Find a challenger</th>
+          </tr>
+        </thead>
+        <tbody id="results"></tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p>
+        Data: <a href="https://github.com/unitedstates/congress-legislators" target="_blank" rel="noopener">@unitedstates/congress-legislators</a>
+        (public domain). Seat links go to <a href="https://ballotpedia.org" target="_blank" rel="noopener">Ballotpedia</a>.
+      </p>
+      <p class="meta" id="dataMeta"></p>
+      <p class="disclaimer">
+        &ldquo;In office since&rdquo; counts a member&rsquo;s current unbroken run of service in
+        Congress, across both chambers. Non-voting delegates are not included.
+      </p>
+    </div>
+  </footer>
+
+  <script src="data/congress-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
