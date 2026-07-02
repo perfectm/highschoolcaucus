@@ -40,7 +40,7 @@ Two moving parts: a data build step and a fully static front end.
 - **Frontend**: Vanilla HTML / CSS / JavaScript (no framework, no dependencies)
 - **Data pipeline**: Python 3 standard library (`urllib`, `json`) via `generate_data.py`
 - **Data source**: @unitedstates/congress-legislators (public domain); primary dates from NCSL
-- **Deployment**: Static, hostable anywhere (GitHub Pages, Netlify, VPS, or the Mac Mini)
+- **Deployment**: Cloudflare Pages (static, auto-deploys on push to `main`, output dir `site`), with a custom domain. Growth path: add serverless Functions + a D1 database on the same platform if dynamic features are needed later. `site/_headers` sets basic security headers.
 
 ## Current Status
 
@@ -49,7 +49,7 @@ Two moving parts: a data build step and a fully static front end.
 ## Next Steps
 
 - [x] Create a GitHub repo and push
-- [ ] Deploy to a static host (GitHub Pages or the [[Home Network|Mac Mini]])
+- [ ] Deploy to Cloudflare Pages (connect the repo, output dir `site`) with a custom domain (e.g. highschoolcaucus.com)
 - [ ] Spot-check a sample of Ballotpedia links in a browser (their bot-challenge returns 202 to scripts, so links can't be status-checked via curl)
 - [ ] Verify the 2026 primary dates against state election offices; add later-cycle dates when set
 - [ ] Consider a "regenerate on a schedule" cron so the data stays current
