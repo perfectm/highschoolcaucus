@@ -55,6 +55,29 @@ STATE_NAMES = {
 }
 STATES_50 = set(STATE_NAMES)
 
+# 2026 statewide primary dates (congressional), by state. Source: NCSL,
+# "2026 State Primary Election Dates" (current as of mid-2026). A few states run
+# more than one primary date; the main federal/congressional primary is used.
+# EDIT THIS TABLE and re-run to correct dates or add a future cycle. Verify with
+# each state's election office before relying on it.
+PRIMARY_DATES = {
+    "AL": "2026-05-19", "AK": "2026-08-18", "AZ": "2026-07-21", "AR": "2026-03-03",
+    "CA": "2026-06-02", "CO": "2026-06-30", "CT": "2026-08-11", "DE": "2026-09-15",
+    "FL": "2026-08-18", "GA": "2026-05-19", "HI": "2026-08-08", "ID": "2026-05-19",
+    "IL": "2026-03-17", "IN": "2026-05-05", "IA": "2026-06-02", "KS": "2026-08-04",
+    "KY": "2026-05-19", "LA": "2026-05-16", "ME": "2026-06-09", "MD": "2026-06-23",
+    "MA": "2026-09-01", "MI": "2026-08-04", "MN": "2026-08-11", "MS": "2026-03-10",
+    "MO": "2026-08-04", "MT": "2026-06-02", "NE": "2026-05-12", "NV": "2026-06-09",
+    "NH": "2026-09-08", "NJ": "2026-06-02", "NM": "2026-06-02", "NY": "2026-06-23",
+    "NC": "2026-03-03", "ND": "2026-06-09", "OH": "2026-05-05", "OK": "2026-06-16",
+    "OR": "2026-05-19", "PA": "2026-05-19", "RI": "2026-09-09", "SC": "2026-06-09",
+    "SD": "2026-06-02", "TN": "2026-08-06", "TX": "2026-03-03", "UT": "2026-06-23",
+    "VT": "2026-08-11", "VA": "2026-08-04", "WA": "2026-08-04", "WV": "2026-05-12",
+    "WI": "2026-08-11", "WY": "2026-08-18",
+}
+# The election cycle the dates above belong to.
+PRIMARY_YEAR = 2026
+
 
 def fetch_legislators() -> list:
     """Download the current-legislators dataset, or read a cached copy."""
@@ -135,6 +158,29 @@ def member_ballotpedia_url(ids: dict) -> str | None:
     return None
 
 
+def next_house_election_year(today: date) -> int:
+    """House seats are up every even year; the general is in early November."""
+    year = today.year
+    if year % 2 == 1:
+        return year + 1
+    return year if today <= date(year, 11, 3) else year + 2
+
+
+def next_primary(state: str, election_year: int, today: date) -> str | None:
+    """The member's next primary date, if one is scheduled and still upcoming.
+
+    We only know dates for PRIMARY_YEAR. A primary that has already been held
+    (or an election in a later cycle whose date isn't set yet) returns None so
+    the site shows "No primary scheduled."
+    """
+    if election_year != PRIMARY_YEAR:
+        return None
+    iso = PRIMARY_DATES.get(state)
+    if not iso or parse_day(iso) < today:
+        return None
+    return iso
+
+
 def build() -> None:
     legislators = fetch_legislators()
     today = date.today()
@@ -194,6 +240,9 @@ def build() -> None:
             record["next_election"] = election_year
             record["ballotpedia_url"] = senate_election_url(state_name, election_year)
             record["ballotpedia_label"] = f"{election_year} Senate race on Ballotpedia"
+
+        next_year = next_house_election_year(today) if chamber == "House" else record["next_election"]
+        record["next_primary"] = next_primary(state, next_year, today)
 
         members.append(record)
 

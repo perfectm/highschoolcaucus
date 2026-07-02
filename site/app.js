@@ -6,13 +6,19 @@
 
   var DATA = window.CONGRESS_DATA;
   var els = {
+    form: document.getElementById("controls"),
     year: document.getElementById("gradYear"),
-    chamber: document.getElementById("chamberFilter"),
     state: document.getElementById("stateFilter"),
-    sort: document.getElementById("sortBy"),
     summary: document.getElementById("summary"),
     resultsWrap: document.getElementById("resultsWrap"),
-    results: document.getElementById("results"),
+    senateTable: document.getElementById("senateTable"),
+    senateBody: document.getElementById("senateBody"),
+    senateCount: document.getElementById("senateCount"),
+    senateEmpty: document.getElementById("senateEmpty"),
+    houseTable: document.getElementById("houseTable"),
+    houseBody: document.getElementById("houseBody"),
+    houseCount: document.getElementById("houseCount"),
+    houseEmpty: document.getElementById("houseEmpty"),
     meta: document.getElementById("dataMeta")
   };
 
@@ -71,49 +77,111 @@
     return esc(m.name);
   }
 
-  function seatCell(m) {
-    return '<span class="seat">' + esc(m.seat_label) +
-      "<small>" + esc(m.seat_long) + "</small></span>";
+  var MONTHS = ["Jan", "Feb", "Mar", "Apr", "May", "Jun",
+    "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
+
+  // Format an ISO date ("2026-08-11") without going through Date(), which would
+  // shift it by the local timezone.
+  function fmtDate(iso) {
+    var p = iso.split("-");
+    return MONTHS[parseInt(p[1], 10) - 1] + " " + parseInt(p[2], 10) + ", " + p[0];
+  }
+
+  function primaryCell(m) {
+    if (m.next_primary) {
+      return '<span class="primary-date">' + fmtDate(m.next_primary) + "</span>";
+    }
+    return '<span class="no-primary">No primary scheduled</span>';
+  }
+
+  // Senate "seat" = the member's rank (senior / junior), pulled from seat_long
+  // ("U.S. Senate (senior)"). Falls back to an em dash if not present.
+  function senateSeat(m) {
+    var mm = (m.seat_long || "").match(/\(([^)]+)\)/);
+    if (mm && mm[1]) return esc(mm[1].charAt(0).toUpperCase() + mm[1].slice(1));
+    return "Senate";
+  }
+
+  // Sort: state alphabetically, then longest-serving first within the state.
+  function byStateThenTenure(a, b) {
+    return a.state_name.localeCompare(b.state_name) ||
+      a.serving_since - b.serving_since ||
+      a.last_name.localeCompare(b.last_name);
   }
 
   function render() {
     var year = parseInt(els.year.value, 10);
     var valid = !isNaN(year) && year >= 1930 && year <= MAX_YEAR;
 
-    if (valid) {
-      if (location.hash !== "#" + year) history.replaceState(null, "", "#" + year);
+    if (valid && location.hash !== "#" + year) {
+      history.replaceState(null, "", "#" + year);
     }
 
     if (!valid) {
       els.resultsWrap.hidden = true;
-      els.results.innerHTML = "";
+      els.senateBody.innerHTML = "";
+      els.houseBody.innerHTML = "";
       els.summary.innerHTML =
-        '<p class="prompt">Type the year you finished high school above to see who has represented Americans ever since.</p>';
+        '<p class="prompt">Enter the year you finished high school and press <strong>Show members</strong>.</p>';
       return;
     }
 
     var list = DATA.members.filter(function (m) { return m.serving_since <= year; });
-
-    if (els.chamber.value !== "all") {
-      list = list.filter(function (m) { return m.chamber === els.chamber.value; });
-    }
     if (els.state.value !== "all") {
       list = list.filter(function (m) { return m.state === els.state.value; });
     }
 
-    var sortBy = els.sort.value;
-    list.sort(function (a, b) {
-      if (sortBy === "name") return a.last_name.localeCompare(b.last_name);
-      if (sortBy === "state") {
-        return a.state_name.localeCompare(b.state_name) ||
-          a.serving_since - b.serving_since;
-      }
-      // tenure: longest serving first, then name
-      return a.serving_since - b.serving_since || a.last_name.localeCompare(b.last_name);
-    });
-
     renderSummary(list, year);
-    renderRows(list);
+
+    if (!list.length) {
+      els.resultsWrap.hidden = true;
+      els.senateBody.innerHTML = "";
+      els.houseBody.innerHTML = "";
+      return;
+    }
+
+    els.resultsWrap.hidden = false;
+    var senate = list.filter(function (m) { return m.chamber === "Senate"; }).sort(byStateThenTenure);
+    var house = list.filter(function (m) { return m.chamber === "House"; }).sort(byStateThenTenure);
+    renderChamber("senate", senate, year);
+    renderChamber("house", house, year);
+  }
+
+  function renderChamber(kind, list, year) {
+    var isSenate = kind === "senate";
+    var body = isSenate ? els.senateBody : els.houseBody;
+    var table = isSenate ? els.senateTable : els.houseTable;
+    var countEl = isSenate ? els.senateCount : els.houseCount;
+    var emptyEl = isSenate ? els.senateEmpty : els.houseEmpty;
+    var noun = isSenate ? "senators" : "representatives";
+
+    countEl.textContent = list.length ? "(" + list.length + ")" : "";
+
+    if (!list.length) {
+      body.innerHTML = "";
+      table.hidden = true;
+      emptyEl.hidden = false;
+      emptyEl.textContent = "No " + noun + " have served continuously since " + year + ".";
+      return;
+    }
+
+    table.hidden = false;
+    emptyEl.hidden = true;
+    body.innerHTML = list.map(function (m) {
+      var seat = isSenate ? senateSeat(m) : esc(m.seat_label);
+      return "<tr>" +
+        '<td class="member-name">' + nameCell(m) + "</td>" +
+        "<td>" + partyCell(m.party) + "</td>" +
+        "<td>" + esc(m.state_name) + "</td>" +
+        '<td class="seat">' + seat + "</td>" +
+        '<td class="num since">' + m.serving_since + "</td>" +
+        '<td class="num">' + m.years + "</td>" +
+        '<td><a class="challenge" href="' + esc(m.ballotpedia_url) +
+        '" target="_blank" rel="noopener" title="' + esc(m.ballotpedia_label) +
+        '">Find a challenger &rarr;</a></td>' +
+        '<td class="primary">' + primaryCell(m) + "</td>" +
+        "</tr>";
+    }).join("");
   }
 
   function renderSummary(list, year) {
@@ -140,46 +208,25 @@
       " held office continuously since you graduated in <strong>" + year + "</strong>.</p>" +
       '<p class="sub">' + house + " in the House, " + senate + " in the Senate.</p>" +
       '<p><span class="dean">Longest serving: ' + esc(dean.name) +
-      " &mdash; in office since " + dean.serving_since + " (" + dean.years + " years)</span></p>";
+      ", in office since " + dean.serving_since + " (" + dean.years + " years)</span></p>";
 
     els.summary.innerHTML = html;
   }
 
-  function renderRows(list) {
-    if (!list.length) {
-      els.results.innerHTML = "";
-      els.resultsWrap.hidden = true;
-      return;
-    }
-    els.resultsWrap.hidden = false;
-
-    var rows = list.map(function (m) {
-      return "<tr>" +
-        '<td class="member-name">' + nameCell(m) + "</td>" +
-        "<td>" + partyCell(m.party) + "</td>" +
-        "<td>" + esc(m.chamber) + "</td>" +
-        "<td>" + seatCell(m) + "</td>" +
-        '<td class="num since">' + m.serving_since + "</td>" +
-        '<td class="num">' + m.years + "</td>" +
-        '<td><a class="challenge" href="' + esc(m.ballotpedia_url) +
-        '" target="_blank" rel="noopener" title="' + esc(m.ballotpedia_label) +
-        '">Find a challenger &rarr;</a></td>' +
-        "</tr>";
-    });
-    els.results.innerHTML = rows.join("");
-  }
-
   // --- wire up events ---
-  ["input", "change"].forEach(function (evt) {
-    els.year.addEventListener(evt, render);
+  // The year is applied on submit (button click or Enter in the field), so the
+  // results don't churn while the user is still typing the year.
+  els.form.addEventListener("submit", function (e) {
+    e.preventDefault();
+    render();
   });
-  [els.chamber, els.state, els.sort].forEach(function (el) {
-    el.addEventListener("change", render);
-  });
+  // The state filter re-renders immediately once a valid year is in place.
+  els.state.addEventListener("change", render);
 
-  // --- prefill from URL hash (e.g. site.html#1995) for shareable links ---
+  // --- initial year: URL hash (shareable links) or a sensible default ---
+  var DEFAULT_YEAR = 1995;
   var fromHash = parseInt((location.hash || "").replace("#", ""), 10);
-  if (!isNaN(fromHash)) els.year.value = fromHash;
+  els.year.value = !isNaN(fromHash) ? fromHash : DEFAULT_YEAR;
 
   render();
 })();

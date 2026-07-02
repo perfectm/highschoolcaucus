@@ -32,7 +32,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Iowa,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Edward J. Markey",
@@ -52,7 +53,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Massachusetts,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": "2026-09-01"
     },
     {
       "name": "Steny H. Hoyer",
@@ -70,7 +72,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MD-05",
       "seat_long": "Maryland's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Maryland%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Harold Rogers",
@@ -88,7 +91,8 @@ window.CONGRESS_DATA = {
       "seat_label": "KY-05",
       "seat_long": "Kentucky's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Kentucky%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Charles E. Schumer",
@@ -108,7 +112,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_New_York,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Christopher H. Smith",
@@ -126,7 +131,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NJ-04",
       "seat_long": "New Jersey's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/New_Jersey%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Ron Wyden",
@@ -146,7 +152,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Oregon,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Richard J. Durbin",
@@ -166,7 +173,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Illinois,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Marcy Kaptur",
@@ -184,7 +192,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OH-09",
       "seat_long": "Ohio's 9th District",
       "ballotpedia_url": "https://ballotpedia.org/Ohio%27s_9th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Mitch McConnell",
@@ -204,7 +213,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Kentucky,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Frank Pallone, Jr.",
@@ -222,7 +232,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NJ-06",
       "seat_long": "New Jersey's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/New_Jersey%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Nancy Pelosi",
@@ -240,7 +251,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-11",
       "seat_long": "California's 11th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_11th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Richard E. Neal",
@@ -258,7 +270,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MA-01",
       "seat_long": "Massachusetts's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Massachusetts%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-09-01"
     },
     {
       "name": "Rosa L. DeLauro",
@@ -276,7 +289,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CT-03",
       "seat_long": "Connecticut's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Connecticut%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "Jack Reed",
@@ -296,7 +310,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Rhode_Island,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": "2026-09-09"
     },
     {
       "name": "Bernard Sanders",
@@ -316,7 +331,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Vermont,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Maxine Waters",
@@ -334,7 +350,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-43",
       "seat_long": "California's 43rd District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_43rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jerrold Nadler",
@@ -352,7 +369,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-12",
       "seat_long": "New York's 12th District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_12th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Sanford D. Bishop, Jr.",
@@ -370,7 +388,8 @@ window.CONGRESS_DATA = {
       "seat_label": "GA-02",
       "seat_long": "Georgia's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Georgia%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Ken Calvert",
@@ -388,7 +407,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-41",
       "seat_long": "California's 41st District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_41st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "James E. Clyburn",
@@ -406,7 +426,8 @@ window.CONGRESS_DATA = {
       "seat_label": "SC-06",
       "seat_long": "South Carolina's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/South_Carolina%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Mike Crapo",
@@ -426,7 +447,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Idaho,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Frank D. Lucas",
@@ -444,7 +466,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OK-03",
       "seat_long": "Oklahoma's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Oklahoma%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Patty Murray",
@@ -464,7 +487,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Washington,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Robert C. \"Bobby\" Scott",
@@ -482,7 +506,8 @@ window.CONGRESS_DATA = {
       "seat_label": "VA-03",
       "seat_long": "Virginia's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Virginia%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Bennie G. Thompson",
@@ -500,7 +525,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MS-02",
       "seat_long": "Mississippi's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Mississippi%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Nydia M. Vel\u00e1zquez",
@@ -518,7 +544,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-07",
       "seat_long": "New York's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Lloyd Doggett",
@@ -536,7 +563,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-37",
       "seat_long": "Texas's 37th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_37th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Lindsey Graham",
@@ -556,7 +584,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_South_Carolina,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Zoe Lofgren",
@@ -574,7 +603,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-18",
       "seat_long": "California's 18th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_18th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Roger F. Wicker",
@@ -594,7 +624,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Mississippi,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Robert B. Aderholt",
@@ -612,7 +643,8 @@ window.CONGRESS_DATA = {
       "seat_label": "AL-04",
       "seat_long": "Alabama's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Alabama%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Susan M. Collins",
@@ -632,7 +664,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Maine,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Danny K. Davis",
@@ -650,7 +683,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IL-07",
       "seat_long": "Illinois's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/Illinois%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Diana DeGette",
@@ -668,7 +702,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CO-01",
       "seat_long": "Colorado's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Colorado%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "James P. McGovern",
@@ -686,7 +721,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MA-02",
       "seat_long": "Massachusetts's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Massachusetts%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-09-01"
     },
     {
       "name": "Gregory W. Meeks",
@@ -704,7 +740,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-05",
       "seat_long": "New York's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jerry Moran",
@@ -724,7 +761,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Kansas,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Brad Sherman",
@@ -742,7 +780,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-32",
       "seat_long": "California's 32nd District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_32nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Adam Smith",
@@ -760,7 +799,8 @@ window.CONGRESS_DATA = {
       "seat_label": "WA-09",
       "seat_long": "Washington's 9th District",
       "ballotpedia_url": "https://ballotpedia.org/Washington%27s_9th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Tammy Baldwin",
@@ -780,7 +820,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Wisconsin,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "John B. Larson",
@@ -798,7 +839,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CT-01",
       "seat_long": "Connecticut's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Connecticut%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "Janice D. Schakowsky",
@@ -816,7 +858,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IL-09",
       "seat_long": "Illinois's 9th District",
       "ballotpedia_url": "https://ballotpedia.org/Illinois%27s_9th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Michael K. Simpson",
@@ -834,7 +877,8 @@ window.CONGRESS_DATA = {
       "seat_label": "ID-02",
       "seat_long": "Idaho's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Idaho%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Mike Thompson",
@@ -852,7 +896,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-04",
       "seat_long": "California's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "John Boozman",
@@ -872,7 +917,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Arkansas,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Maria Cantwell",
@@ -892,7 +938,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Washington,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Shelley Moore Capito",
@@ -912,7 +959,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_West_Virginia,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Sam Graves",
@@ -930,7 +978,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MO-06",
       "seat_long": "Missouri's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/Missouri%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Rick Larsen",
@@ -948,7 +997,8 @@ window.CONGRESS_DATA = {
       "seat_label": "WA-02",
       "seat_long": "Washington's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Washington%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Stephen F. Lynch",
@@ -966,7 +1016,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MA-08",
       "seat_long": "Massachusetts's 8th District",
       "ballotpedia_url": "https://ballotpedia.org/Massachusetts%27s_8th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-09-01"
     },
     {
       "name": "Betty McCollum",
@@ -984,7 +1035,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MN-04",
       "seat_long": "Minnesota's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Minnesota%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "Adam B. Schiff",
@@ -1004,7 +1056,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_California,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Joe Wilson",
@@ -1022,7 +1075,8 @@ window.CONGRESS_DATA = {
       "seat_label": "SC-02",
       "seat_long": "South Carolina's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/South_Carolina%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "John Cornyn",
@@ -1042,7 +1096,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Texas,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Marsha Blackburn",
@@ -1062,7 +1117,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Tennessee,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "John R. Carter",
@@ -1080,7 +1136,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-31",
       "seat_long": "Texas's 31st District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_31st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Tom Cole",
@@ -1098,7 +1155,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OK-04",
       "seat_long": "Oklahoma's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Oklahoma%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Mario Diaz-Balart",
@@ -1116,7 +1174,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-26",
       "seat_long": "Florida's 26th District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_26th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Lisa Murkowski",
@@ -1136,7 +1195,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Alaska,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Mike Rogers",
@@ -1154,7 +1214,8 @@ window.CONGRESS_DATA = {
       "seat_label": "AL-03",
       "seat_long": "Alabama's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Alabama%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Linda T. S\u00e1nchez",
@@ -1172,7 +1233,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-38",
       "seat_long": "California's 38th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_38th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Michael R. Turner",
@@ -1190,7 +1252,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OH-10",
       "seat_long": "Ohio's 10th District",
       "ballotpedia_url": "https://ballotpedia.org/Ohio%27s_10th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Chris Van Hollen",
@@ -1210,7 +1273,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Maryland,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Emanuel Cleaver",
@@ -1228,7 +1292,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MO-05",
       "seat_long": "Missouri's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Missouri%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Jim Costa",
@@ -1246,7 +1311,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-21",
       "seat_long": "California's 21st District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_21st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Henry Cuellar",
@@ -1264,7 +1330,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-28",
       "seat_long": "Texas's 28th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_28th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Virginia Foxx",
@@ -1282,7 +1349,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NC-05",
       "seat_long": "North Carolina's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/North_Carolina%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Al Green",
@@ -1300,7 +1368,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-09",
       "seat_long": "Texas's 9th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_9th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Doris O. Matsui",
@@ -1318,7 +1387,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-07",
       "seat_long": "California's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Michael T. McCaul",
@@ -1336,7 +1406,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-10",
       "seat_long": "Texas's 10th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_10th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Gwen Moore",
@@ -1354,7 +1425,8 @@ window.CONGRESS_DATA = {
       "seat_label": "WI-04",
       "seat_long": "Wisconsin's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Wisconsin%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "John Thune",
@@ -1374,7 +1446,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_South_Dakota,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Debbie Wasserman Schultz",
@@ -1392,7 +1465,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-25",
       "seat_long": "Florida's 25th District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_25th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "John Barrasso",
@@ -1412,7 +1486,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Wyoming,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Gus M. Bilirakis",
@@ -1430,7 +1505,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-12",
       "seat_long": "Florida's 12th District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_12th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Vern Buchanan",
@@ -1448,7 +1524,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-16",
       "seat_long": "Florida's 16th District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_16th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Kathy Castor",
@@ -1466,7 +1543,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-14",
       "seat_long": "Florida's 14th District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_14th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Yvette D. Clarke",
@@ -1484,7 +1562,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-09",
       "seat_long": "New York's 9th District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_9th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Steve Cohen",
@@ -1502,7 +1581,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TN-09",
       "seat_long": "Tennessee's 9th District",
       "ballotpedia_url": "https://ballotpedia.org/Tennessee%27s_9th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-06"
     },
     {
       "name": "Joe Courtney",
@@ -1520,7 +1600,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CT-02",
       "seat_long": "Connecticut's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Connecticut%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "Kirsten E. Gillibrand",
@@ -1540,7 +1621,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_New_York,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Mazie K. Hirono",
@@ -1560,7 +1642,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Hawaii,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Henry C. \"Hank\" Johnson, Jr.",
@@ -1578,7 +1661,8 @@ window.CONGRESS_DATA = {
       "seat_label": "GA-04",
       "seat_long": "Georgia's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Georgia%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jim Jordan",
@@ -1596,7 +1680,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OH-04",
       "seat_long": "Ohio's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Ohio%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Amy Klobuchar",
@@ -1616,7 +1701,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Minnesota,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Robert E. Latta",
@@ -1634,7 +1720,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OH-05",
       "seat_long": "Ohio's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Ohio%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Christopher Murphy",
@@ -1654,7 +1741,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Connecticut,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Adrian Smith",
@@ -1672,7 +1760,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NE-03",
       "seat_long": "Nebraska's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Nebraska%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Peter Welch",
@@ -1692,7 +1781,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Vermont,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Sheldon Whitehouse",
@@ -1712,7 +1802,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Rhode_Island,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Robert J. Wittman",
@@ -1730,7 +1821,8 @@ window.CONGRESS_DATA = {
       "seat_label": "VA-01",
       "seat_long": "Virginia's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Virginia%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Andr\u00e9 Carson",
@@ -1748,7 +1840,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IN-07",
       "seat_long": "Indiana's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/Indiana%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Steve Scalise",
@@ -1766,7 +1859,8 @@ window.CONGRESS_DATA = {
       "seat_label": "LA-01",
       "seat_long": "Louisiana's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Louisiana%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Michael F. Bennet",
@@ -1786,7 +1880,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Colorado,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Bill Cassidy",
@@ -1806,7 +1901,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Louisiana,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Judy Chu",
@@ -1824,7 +1920,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-28",
       "seat_long": "California's 28th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_28th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "John Garamendi",
@@ -1842,7 +1939,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-08",
       "seat_long": "California's 8th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_8th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Brett Guthrie",
@@ -1860,7 +1958,8 @@ window.CONGRESS_DATA = {
       "seat_label": "KY-02",
       "seat_long": "Kentucky's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Kentucky%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Martin Heinrich",
@@ -1880,7 +1979,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_New_Mexico,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "James A. Himes",
@@ -1898,7 +1998,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CT-04",
       "seat_long": "Connecticut's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Connecticut%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "Ben Ray Luj\u00e1n",
@@ -1918,7 +2019,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_New_Mexico,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Tom McClintock",
@@ -1936,7 +2038,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-05",
       "seat_long": "California's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jeff Merkley",
@@ -1956,7 +2059,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Oregon,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Gary C. Peters",
@@ -1976,7 +2080,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Michigan,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Chellie Pingree",
@@ -1994,7 +2099,8 @@ window.CONGRESS_DATA = {
       "seat_label": "ME-01",
       "seat_long": "Maine's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Maine%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Mike Quigley",
@@ -2012,7 +2118,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IL-05",
       "seat_long": "Illinois's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Illinois%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "James E. Risch",
@@ -2032,7 +2139,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Idaho,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jeanne Shaheen",
@@ -2052,7 +2160,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_New_Hampshire,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": "2026-09-08"
     },
     {
       "name": "Glenn Thompson",
@@ -2070,7 +2179,8 @@ window.CONGRESS_DATA = {
       "seat_label": "PA-15",
       "seat_long": "Pennsylvania's 15th District",
       "ballotpedia_url": "https://ballotpedia.org/Pennsylvania%27s_15th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Paul Tonko",
@@ -2088,7 +2198,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-20",
       "seat_long": "New York's 20th District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_20th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Mark R. Warner",
@@ -2108,7 +2219,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Virginia,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Christopher A. Coons",
@@ -2128,7 +2240,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Delaware,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": "2026-09-15"
     },
     {
       "name": "Mark E. Amodei",
@@ -2146,7 +2259,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NV-02",
       "seat_long": "Nevada's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Nevada%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Richard Blumenthal",
@@ -2166,7 +2280,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Connecticut,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Eric A. \"Rick\" Crawford",
@@ -2184,7 +2299,8 @@ window.CONGRESS_DATA = {
       "seat_label": "AR-01",
       "seat_long": "Arkansas's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Arkansas%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Scott DesJarlais",
@@ -2202,7 +2318,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TN-04",
       "seat_long": "Tennessee's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Tennessee%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-06"
     },
     {
       "name": "Charles J. \"Chuck\" Fleischmann",
@@ -2220,7 +2337,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TN-03",
       "seat_long": "Tennessee's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Tennessee%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-06"
     },
     {
       "name": "Paul A. Gosar",
@@ -2238,7 +2356,8 @@ window.CONGRESS_DATA = {
       "seat_label": "AZ-09",
       "seat_long": "Arizona's 9th District",
       "ballotpedia_url": "https://ballotpedia.org/Arizona%27s_9th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-07-21"
     },
     {
       "name": "H. Morgan Griffith",
@@ -2256,7 +2375,8 @@ window.CONGRESS_DATA = {
       "seat_label": "VA-09",
       "seat_long": "Virginia's 9th District",
       "ballotpedia_url": "https://ballotpedia.org/Virginia%27s_9th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Andy Harris",
@@ -2274,7 +2394,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MD-01",
       "seat_long": "Maryland's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Maryland%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "John Hoeven",
@@ -2294,7 +2415,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_North_Dakota,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Bill Huizenga",
@@ -2312,7 +2434,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MI-04",
       "seat_long": "Michigan's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Michigan%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Ron Johnson",
@@ -2332,7 +2455,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Wisconsin,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "William R. Keating",
@@ -2350,7 +2474,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MA-09",
       "seat_long": "Massachusetts's 9th District",
       "ballotpedia_url": "https://ballotpedia.org/Massachusetts%27s_9th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-09-01"
     },
     {
       "name": "Mike Kelly",
@@ -2368,7 +2493,8 @@ window.CONGRESS_DATA = {
       "seat_label": "PA-16",
       "seat_long": "Pennsylvania's 16th District",
       "ballotpedia_url": "https://ballotpedia.org/Pennsylvania%27s_16th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "James Lankford",
@@ -2388,7 +2514,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Oklahoma,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Mike Lee",
@@ -2408,7 +2535,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Utah,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Rand Paul",
@@ -2428,7 +2556,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Kentucky,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "David Schweikert",
@@ -2446,7 +2575,8 @@ window.CONGRESS_DATA = {
       "seat_label": "AZ-01",
       "seat_long": "Arizona's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Arizona%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-07-21"
     },
     {
       "name": "Austin Scott",
@@ -2464,7 +2594,8 @@ window.CONGRESS_DATA = {
       "seat_label": "GA-08",
       "seat_long": "Georgia's 8th District",
       "ballotpedia_url": "https://ballotpedia.org/Georgia%27s_8th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Tim Scott",
@@ -2484,7 +2615,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_South_Carolina,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Terri A. Sewell",
@@ -2502,7 +2634,8 @@ window.CONGRESS_DATA = {
       "seat_label": "AL-07",
       "seat_long": "Alabama's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/Alabama%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Tim Walberg",
@@ -2520,7 +2653,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MI-05",
       "seat_long": "Michigan's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Michigan%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Daniel Webster",
@@ -2538,7 +2672,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-11",
       "seat_long": "Florida's 11th District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_11th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Frederica S. Wilson",
@@ -2556,7 +2691,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-24",
       "seat_long": "Florida's 24th District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_24th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Steve Womack",
@@ -2574,7 +2710,8 @@ window.CONGRESS_DATA = {
       "seat_label": "AR-03",
       "seat_long": "Arkansas's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Arkansas%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Todd Young",
@@ -2594,7 +2731,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Indiana,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Suzanne Bonamici",
@@ -2612,7 +2750,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OR-01",
       "seat_long": "Oregon's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Oregon%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Suzan K. DelBene",
@@ -2630,7 +2769,8 @@ window.CONGRESS_DATA = {
       "seat_label": "WA-01",
       "seat_long": "Washington's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Washington%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Thomas Massie",
@@ -2648,7 +2788,8 @@ window.CONGRESS_DATA = {
       "seat_label": "KY-04",
       "seat_long": "Kentucky's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Kentucky%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Brian Schatz",
@@ -2668,7 +2809,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Hawaii,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Andy Barr",
@@ -2686,7 +2828,8 @@ window.CONGRESS_DATA = {
       "seat_label": "KY-06",
       "seat_long": "Kentucky's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/Kentucky%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Joyce Beatty",
@@ -2704,7 +2847,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OH-03",
       "seat_long": "Ohio's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Ohio%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Ami Bera",
@@ -2722,7 +2866,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-06",
       "seat_long": "California's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Cory A. Booker",
@@ -2742,7 +2887,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_New_Jersey,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Julia Brownley",
@@ -2760,7 +2906,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-26",
       "seat_long": "California's 26th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_26th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Joaquin Castro",
@@ -2778,7 +2925,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-20",
       "seat_long": "Texas's 20th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_20th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Katherine M. Clark",
@@ -2796,7 +2944,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MA-05",
       "seat_long": "Massachusetts's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Massachusetts%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-09-01"
     },
     {
       "name": "Tom Cotton",
@@ -2816,7 +2965,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Arkansas,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Kevin Cramer",
@@ -2836,7 +2986,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_North_Dakota,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Ted Cruz",
@@ -2856,7 +3007,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Texas,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Steve Daines",
@@ -2876,7 +3028,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Montana,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Tammy Duckworth",
@@ -2896,7 +3049,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Illinois,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Deb Fischer",
@@ -2916,7 +3070,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Nebraska,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Bill Foster",
@@ -2934,7 +3089,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IL-11",
       "seat_long": "Illinois's 11th District",
       "ballotpedia_url": "https://ballotpedia.org/Illinois%27s_11th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Lois Frankel",
@@ -2952,7 +3108,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-22",
       "seat_long": "Florida's 22nd District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_22nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Richard Hudson",
@@ -2970,7 +3127,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NC-09",
       "seat_long": "North Carolina's 9th District",
       "ballotpedia_url": "https://ballotpedia.org/North_Carolina%27s_9th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jared Huffman",
@@ -2988,7 +3146,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-02",
       "seat_long": "California's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Hakeem S. Jeffries",
@@ -3006,7 +3165,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-08",
       "seat_long": "New York's 8th District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_8th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "David P. Joyce",
@@ -3024,7 +3184,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OH-14",
       "seat_long": "Ohio's 14th District",
       "ballotpedia_url": "https://ballotpedia.org/Ohio%27s_14th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Tim Kaine",
@@ -3044,7 +3205,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Virginia,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Robin L. Kelly",
@@ -3062,7 +3224,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IL-02",
       "seat_long": "Illinois's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Illinois%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Angus S. King, Jr.",
@@ -3082,7 +3245,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Maine,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Grace Meng",
@@ -3100,7 +3264,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-06",
       "seat_long": "New York's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Scott Perry",
@@ -3118,7 +3283,8 @@ window.CONGRESS_DATA = {
       "seat_label": "PA-10",
       "seat_long": "Pennsylvania's 10th District",
       "ballotpedia_url": "https://ballotpedia.org/Pennsylvania%27s_10th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Scott H. Peters",
@@ -3136,7 +3302,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-50",
       "seat_long": "California's 50th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_50th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Mark Pocan",
@@ -3154,7 +3321,8 @@ window.CONGRESS_DATA = {
       "seat_label": "WI-02",
       "seat_long": "Wisconsin's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Wisconsin%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "Raul Ruiz",
@@ -3172,7 +3340,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-25",
       "seat_long": "California's 25th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_25th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jason Smith",
@@ -3190,7 +3359,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MO-08",
       "seat_long": "Missouri's 8th District",
       "ballotpedia_url": "https://ballotpedia.org/Missouri%27s_8th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Mark Takano",
@@ -3208,7 +3378,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-39",
       "seat_long": "California's 39th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_39th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Dina Titus",
@@ -3226,7 +3397,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NV-01",
       "seat_long": "Nevada's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Nevada%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Juan Vargas",
@@ -3244,7 +3416,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-52",
       "seat_long": "California's 52nd District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_52nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Marc A. Veasey",
@@ -3262,7 +3435,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-33",
       "seat_long": "Texas's 33rd District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_33rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Ann Wagner",
@@ -3280,7 +3454,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MO-02",
       "seat_long": "Missouri's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Missouri%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Elizabeth Warren",
@@ -3300,7 +3475,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Massachusetts,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Randy K. Weber, Sr.",
@@ -3318,7 +3494,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-14",
       "seat_long": "Texas's 14th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_14th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Roger Williams",
@@ -3336,7 +3513,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-25",
       "seat_long": "Texas's 25th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_25th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Alma S. Adams",
@@ -3354,7 +3532,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NC-12",
       "seat_long": "North Carolina's 12th District",
       "ballotpedia_url": "https://ballotpedia.org/North_Carolina%27s_12th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Donald Norcross",
@@ -3372,7 +3551,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NJ-01",
       "seat_long": "New Jersey's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/New_Jersey%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Pete Aguilar",
@@ -3390,7 +3570,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-33",
       "seat_long": "California's 33rd District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_33rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Rick W. Allen",
@@ -3408,7 +3589,8 @@ window.CONGRESS_DATA = {
       "seat_label": "GA-12",
       "seat_long": "Georgia's 12th District",
       "ballotpedia_url": "https://ballotpedia.org/Georgia%27s_12th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Brian Babin",
@@ -3426,7 +3608,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-36",
       "seat_long": "Texas's 36th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_36th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Donald S. Beyer, Jr.",
@@ -3444,7 +3627,8 @@ window.CONGRESS_DATA = {
       "seat_label": "VA-08",
       "seat_long": "Virginia's 8th District",
       "ballotpedia_url": "https://ballotpedia.org/Virginia%27s_8th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Mike Bost",
@@ -3462,7 +3646,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IL-12",
       "seat_long": "Illinois's 12th District",
       "ballotpedia_url": "https://ballotpedia.org/Illinois%27s_12th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Brendan F. Boyle",
@@ -3480,7 +3665,8 @@ window.CONGRESS_DATA = {
       "seat_label": "PA-02",
       "seat_long": "Pennsylvania's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Pennsylvania%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Earl L. \"Buddy\" Carter",
@@ -3498,7 +3684,8 @@ window.CONGRESS_DATA = {
       "seat_label": "GA-01",
       "seat_long": "Georgia's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Georgia%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Mark DeSaulnier",
@@ -3516,7 +3703,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-10",
       "seat_long": "California's 10th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_10th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Debbie Dingell",
@@ -3534,7 +3722,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MI-06",
       "seat_long": "Michigan's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/Michigan%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Tom Emmer",
@@ -3552,7 +3741,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MN-06",
       "seat_long": "Minnesota's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/Minnesota%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "Joni Ernst",
@@ -3572,7 +3762,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Iowa,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Ruben Gallego",
@@ -3592,7 +3783,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Arizona,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Glenn Grothman",
@@ -3610,7 +3802,8 @@ window.CONGRESS_DATA = {
       "seat_label": "WI-06",
       "seat_long": "Wisconsin's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/Wisconsin%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "J. French Hill",
@@ -3628,7 +3821,8 @@ window.CONGRESS_DATA = {
       "seat_label": "AR-02",
       "seat_long": "Arkansas's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Arkansas%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Trent Kelly",
@@ -3646,7 +3840,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MS-01",
       "seat_long": "Mississippi's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Mississippi%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Darin LaHood",
@@ -3664,7 +3859,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IL-16",
       "seat_long": "Illinois's 16th District",
       "ballotpedia_url": "https://ballotpedia.org/Illinois%27s_16th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Ted Lieu",
@@ -3682,7 +3878,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-36",
       "seat_long": "California's 36th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_36th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Barry Loudermilk",
@@ -3700,7 +3897,8 @@ window.CONGRESS_DATA = {
       "seat_label": "GA-11",
       "seat_long": "Georgia's 11th District",
       "ballotpedia_url": "https://ballotpedia.org/Georgia%27s_11th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "John R. Moolenaar",
@@ -3718,7 +3916,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MI-02",
       "seat_long": "Michigan's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Michigan%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Seth Moulton",
@@ -3736,7 +3935,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MA-06",
       "seat_long": "Massachusetts's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/Massachusetts%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-09-01"
     },
     {
       "name": "Dan Newhouse",
@@ -3754,7 +3954,8 @@ window.CONGRESS_DATA = {
       "seat_label": "WA-04",
       "seat_long": "Washington's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Washington%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Gary J. Palmer",
@@ -3772,7 +3973,8 @@ window.CONGRESS_DATA = {
       "seat_label": "AL-06",
       "seat_long": "Alabama's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/Alabama%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Mike Rounds",
@@ -3792,7 +3994,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_South_Dakota,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "David Rouzer",
@@ -3810,7 +4013,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NC-07",
       "seat_long": "North Carolina's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/North_Carolina%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Elise M. Stefanik",
@@ -3828,7 +4032,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-21",
       "seat_long": "New York's 21st District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_21st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Dan Sullivan",
@@ -3848,7 +4053,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Alaska,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Thom Tillis",
@@ -3868,7 +4074,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_North_Carolina,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Norma J. Torres",
@@ -3886,7 +4093,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-35",
       "seat_long": "California's 35th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_35th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Bonnie Watson Coleman",
@@ -3904,7 +4112,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NJ-12",
       "seat_long": "New Jersey's 12th District",
       "ballotpedia_url": "https://ballotpedia.org/New_Jersey%27s_12th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Bruce Westerman",
@@ -3922,7 +4131,8 @@ window.CONGRESS_DATA = {
       "seat_label": "AR-04",
       "seat_long": "Arkansas's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Arkansas%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "James Comer",
@@ -3940,7 +4150,8 @@ window.CONGRESS_DATA = {
       "seat_label": "KY-01",
       "seat_long": "Kentucky's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Kentucky%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Warren Davidson",
@@ -3958,7 +4169,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OH-08",
       "seat_long": "Ohio's 8th District",
       "ballotpedia_url": "https://ballotpedia.org/Ohio%27s_8th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Dwight Evans",
@@ -3976,7 +4188,8 @@ window.CONGRESS_DATA = {
       "seat_label": "PA-03",
       "seat_long": "Pennsylvania's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Pennsylvania%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jodey C. Arrington",
@@ -3994,7 +4207,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-19",
       "seat_long": "Texas's 19th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_19th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Don Bacon",
@@ -4012,7 +4226,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NE-02",
       "seat_long": "Nebraska's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Nebraska%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jim Banks",
@@ -4032,7 +4247,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Indiana,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Nanette Diaz Barrag\u00e1n",
@@ -4050,7 +4266,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-44",
       "seat_long": "California's 44th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_44th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jack Bergman",
@@ -4068,7 +4285,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MI-01",
       "seat_long": "Michigan's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Michigan%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Andy Biggs",
@@ -4086,7 +4304,8 @@ window.CONGRESS_DATA = {
       "seat_label": "AZ-05",
       "seat_long": "Arizona's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Arizona%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-07-21"
     },
     {
       "name": "Lisa Blunt Rochester",
@@ -4106,7 +4325,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Delaware,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Ted Budd",
@@ -4126,7 +4346,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_North_Carolina,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Salud O. Carbajal",
@@ -4144,7 +4365,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-24",
       "seat_long": "California's 24th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_24th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "J. Luis Correa",
@@ -4162,7 +4384,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-46",
       "seat_long": "California's 46th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_46th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Catherine Cortez Masto",
@@ -4182,7 +4405,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Nevada,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "John R. Curtis",
@@ -4202,7 +4426,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Utah,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Neal P. Dunn",
@@ -4220,7 +4445,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-02",
       "seat_long": "Florida's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Adriano Espaillat",
@@ -4238,7 +4464,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-13",
       "seat_long": "New York's 13th District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_13th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Ron Estes",
@@ -4256,7 +4483,8 @@ window.CONGRESS_DATA = {
       "seat_label": "KS-04",
       "seat_long": "Kansas's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Kansas%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Brian K. Fitzpatrick",
@@ -4274,7 +4502,8 @@ window.CONGRESS_DATA = {
       "seat_label": "PA-01",
       "seat_long": "Pennsylvania's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Pennsylvania%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jimmy Gomez",
@@ -4292,7 +4521,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-34",
       "seat_long": "California's 34th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_34th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Vicente Gonzalez",
@@ -4310,7 +4540,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-34",
       "seat_long": "Texas's 34th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_34th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Josh Gottheimer",
@@ -4328,7 +4559,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NJ-05",
       "seat_long": "New Jersey's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/New_Jersey%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Margaret Wood Hassan",
@@ -4348,7 +4580,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_New_Hampshire,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Clay Higgins",
@@ -4366,7 +4599,8 @@ window.CONGRESS_DATA = {
       "seat_label": "LA-03",
       "seat_long": "Louisiana's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Louisiana%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Pramila Jayapal",
@@ -4384,7 +4618,8 @@ window.CONGRESS_DATA = {
       "seat_label": "WA-07",
       "seat_long": "Washington's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/Washington%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Mike Johnson",
@@ -4402,7 +4637,8 @@ window.CONGRESS_DATA = {
       "seat_label": "LA-04",
       "seat_long": "Louisiana's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Louisiana%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "John Kennedy",
@@ -4422,7 +4658,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Louisiana,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Ro Khanna",
@@ -4440,7 +4677,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-17",
       "seat_long": "California's 17th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_17th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Raja Krishnamoorthi",
@@ -4458,7 +4696,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IL-08",
       "seat_long": "Illinois's 8th District",
       "ballotpedia_url": "https://ballotpedia.org/Illinois%27s_8th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "David Kustoff",
@@ -4476,7 +4715,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TN-08",
       "seat_long": "Tennessee's 8th District",
       "ballotpedia_url": "https://ballotpedia.org/Tennessee%27s_8th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-06"
     },
     {
       "name": "Roger Marshall",
@@ -4496,7 +4736,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Kansas,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Brian J. Mast",
@@ -4514,7 +4755,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-21",
       "seat_long": "Florida's 21st District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_21st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Ralph Norman",
@@ -4532,7 +4774,8 @@ window.CONGRESS_DATA = {
       "seat_label": "SC-05",
       "seat_long": "South Carolina's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/South_Carolina%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jimmy Panetta",
@@ -4550,7 +4793,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-19",
       "seat_long": "California's 19th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_19th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jamie Raskin",
@@ -4568,7 +4812,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MD-08",
       "seat_long": "Maryland's 8th District",
       "ballotpedia_url": "https://ballotpedia.org/Maryland%27s_8th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jacky Rosen",
@@ -4588,7 +4833,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Nevada,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "John H. Rutherford",
@@ -4606,7 +4852,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-05",
       "seat_long": "Florida's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Bradley Scott Schneider",
@@ -4624,7 +4871,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IL-10",
       "seat_long": "Illinois's 10th District",
       "ballotpedia_url": "https://ballotpedia.org/Illinois%27s_10th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Lloyd Smucker",
@@ -4642,7 +4890,8 @@ window.CONGRESS_DATA = {
       "seat_label": "PA-11",
       "seat_long": "Pennsylvania's 11th District",
       "ballotpedia_url": "https://ballotpedia.org/Pennsylvania%27s_11th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Darren Soto",
@@ -4660,7 +4909,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-09",
       "seat_long": "Florida's 9th District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_9th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Troy Balderson",
@@ -4678,7 +4928,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OH-12",
       "seat_long": "Ohio's 12th District",
       "ballotpedia_url": "https://ballotpedia.org/Ohio%27s_12th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Michael Cloud",
@@ -4696,7 +4947,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-27",
       "seat_long": "Texas's 27th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_27th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Kevin Hern",
@@ -4714,7 +4966,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OK-01",
       "seat_long": "Oklahoma's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Oklahoma%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Cindy Hyde-Smith",
@@ -4734,7 +4987,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Mississippi,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Joseph D. Morelle",
@@ -4752,7 +5006,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-25",
       "seat_long": "New York's 25th District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_25th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Mary Gay Scanlon",
@@ -4770,7 +5025,8 @@ window.CONGRESS_DATA = {
       "seat_label": "PA-05",
       "seat_long": "Pennsylvania's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Pennsylvania%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Tina Smith",
@@ -4790,7 +5046,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Minnesota,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "James R. Baird",
@@ -4808,7 +5065,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IN-04",
       "seat_long": "Indiana's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Indiana%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Tim Burchett",
@@ -4826,7 +5084,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TN-02",
       "seat_long": "Tennessee's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Tennessee%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-06"
     },
     {
       "name": "Ed Case",
@@ -4844,7 +5103,8 @@ window.CONGRESS_DATA = {
       "seat_label": "HI-01",
       "seat_long": "Hawaii's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Hawaii%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-08"
     },
     {
       "name": "Sean Casten",
@@ -4862,7 +5122,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IL-06",
       "seat_long": "Illinois's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/Illinois%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Ben Cline",
@@ -4880,7 +5141,8 @@ window.CONGRESS_DATA = {
       "seat_label": "VA-06",
       "seat_long": "Virginia's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/Virginia%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Angie Craig",
@@ -4898,7 +5160,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MN-02",
       "seat_long": "Minnesota's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Minnesota%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "Dan Crenshaw",
@@ -4916,7 +5179,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-02",
       "seat_long": "Texas's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jason Crow",
@@ -4934,7 +5198,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CO-06",
       "seat_long": "Colorado's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/Colorado%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Sharice Davids",
@@ -4952,7 +5217,8 @@ window.CONGRESS_DATA = {
       "seat_label": "KS-03",
       "seat_long": "Kansas's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Kansas%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Madeleine Dean",
@@ -4970,7 +5236,8 @@ window.CONGRESS_DATA = {
       "seat_label": "PA-04",
       "seat_long": "Pennsylvania's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Pennsylvania%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Veronica Escobar",
@@ -4988,7 +5255,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-16",
       "seat_long": "Texas's 16th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_16th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Lizzie Fletcher",
@@ -5006,7 +5274,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-07",
       "seat_long": "Texas's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Russ Fulcher",
@@ -5024,7 +5293,8 @@ window.CONGRESS_DATA = {
       "seat_label": "ID-01",
       "seat_long": "Idaho's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Idaho%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Sylvia R. Garcia",
@@ -5042,7 +5312,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-29",
       "seat_long": "Texas's 29th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_29th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jes\u00fas G. \"Chuy\" Garc\u00eda",
@@ -5060,7 +5331,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IL-04",
       "seat_long": "Illinois's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Illinois%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jared F. Golden",
@@ -5078,7 +5350,8 @@ window.CONGRESS_DATA = {
       "seat_label": "ME-02",
       "seat_long": "Maine's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Maine%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Lance Gooden",
@@ -5096,7 +5369,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-05",
       "seat_long": "Texas's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Michael Guest",
@@ -5114,7 +5388,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MS-03",
       "seat_long": "Mississippi's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Mississippi%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Josh Harder",
@@ -5132,7 +5407,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-09",
       "seat_long": "California's 9th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_9th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Josh Hawley",
@@ -5152,7 +5428,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Missouri,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jahana Hayes",
@@ -5170,7 +5447,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CT-05",
       "seat_long": "Connecticut's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Connecticut%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "Steven Horsford",
@@ -5188,7 +5466,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NV-04",
       "seat_long": "Nevada's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Nevada%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Chrissy Houlahan",
@@ -5206,7 +5485,8 @@ window.CONGRESS_DATA = {
       "seat_label": "PA-06",
       "seat_long": "Pennsylvania's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/Pennsylvania%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Dusty Johnson",
@@ -5224,7 +5504,8 @@ window.CONGRESS_DATA = {
       "seat_label": "SD-AL",
       "seat_long": "South Dakota At-Large",
       "ballotpedia_url": "https://ballotpedia.org/South_Dakota%27s_At-Large_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "John Joyce",
@@ -5242,7 +5523,8 @@ window.CONGRESS_DATA = {
       "seat_label": "PA-13",
       "seat_long": "Pennsylvania's 13th District",
       "ballotpedia_url": "https://ballotpedia.org/Pennsylvania%27s_13th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Andy Kim",
@@ -5262,7 +5544,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_New_Jersey,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Susie Lee",
@@ -5280,7 +5563,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NV-03",
       "seat_long": "Nevada's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Nevada%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Mike Levin",
@@ -5298,7 +5582,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-49",
       "seat_long": "California's 49th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_49th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Lucy McBath",
@@ -5316,7 +5601,8 @@ window.CONGRESS_DATA = {
       "seat_label": "GA-06",
       "seat_long": "Georgia's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/Georgia%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Daniel Meuser",
@@ -5334,7 +5620,8 @@ window.CONGRESS_DATA = {
       "seat_label": "PA-09",
       "seat_long": "Pennsylvania's 9th District",
       "ballotpedia_url": "https://ballotpedia.org/Pennsylvania%27s_9th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Carol D. Miller",
@@ -5352,7 +5639,8 @@ window.CONGRESS_DATA = {
       "seat_label": "WV-01",
       "seat_long": "West Virginia's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/West_Virginia%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Gregory F. Murphy",
@@ -5370,7 +5658,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NC-03",
       "seat_long": "North Carolina's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/North_Carolina%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Joe Neguse",
@@ -5388,7 +5677,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CO-02",
       "seat_long": "Colorado's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Colorado%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Alexandria Ocasio-Cortez",
@@ -5406,7 +5696,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-14",
       "seat_long": "New York's 14th District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_14th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Ilhan Omar",
@@ -5424,7 +5715,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MN-05",
       "seat_long": "Minnesota's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Minnesota%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "Chris Pappas",
@@ -5442,7 +5734,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NH-01",
       "seat_long": "New Hampshire's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/New_Hampshire%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-09-08"
     },
     {
       "name": "Ayanna Pressley",
@@ -5460,7 +5753,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MA-07",
       "seat_long": "Massachusetts's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/Massachusetts%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-09-01"
     },
     {
       "name": "Guy Reschenthaler",
@@ -5478,7 +5772,8 @@ window.CONGRESS_DATA = {
       "seat_label": "PA-14",
       "seat_long": "Pennsylvania's 14th District",
       "ballotpedia_url": "https://ballotpedia.org/Pennsylvania%27s_14th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "John W. Rose",
@@ -5496,7 +5791,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TN-06",
       "seat_long": "Tennessee's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/Tennessee%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-06"
     },
     {
       "name": "Chip Roy",
@@ -5514,7 +5810,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-21",
       "seat_long": "Texas's 21st District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_21st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Kim Schrier",
@@ -5532,7 +5829,8 @@ window.CONGRESS_DATA = {
       "seat_label": "WA-08",
       "seat_long": "Washington's 8th District",
       "ballotpedia_url": "https://ballotpedia.org/Washington%27s_8th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Rick Scott",
@@ -5552,7 +5850,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Florida,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Elissa Slotkin",
@@ -5572,7 +5871,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Michigan,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Greg Stanton",
@@ -5590,7 +5890,8 @@ window.CONGRESS_DATA = {
       "seat_label": "AZ-04",
       "seat_long": "Arizona's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Arizona%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-07-21"
     },
     {
       "name": "Pete Stauber",
@@ -5608,7 +5909,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MN-08",
       "seat_long": "Minnesota's 8th District",
       "ballotpedia_url": "https://ballotpedia.org/Minnesota%27s_8th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "Bryan Steil",
@@ -5626,7 +5928,8 @@ window.CONGRESS_DATA = {
       "seat_label": "WI-01",
       "seat_long": "Wisconsin's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Wisconsin%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "W. Gregory Steube",
@@ -5644,7 +5947,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-17",
       "seat_long": "Florida's 17th District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_17th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Haley M. Stevens",
@@ -5662,7 +5966,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MI-11",
       "seat_long": "Michigan's 11th District",
       "ballotpedia_url": "https://ballotpedia.org/Michigan%27s_11th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "William R. Timmons IV",
@@ -5680,7 +5985,8 @@ window.CONGRESS_DATA = {
       "seat_label": "SC-04",
       "seat_long": "South Carolina's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/South_Carolina%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Rashida Tlaib",
@@ -5698,7 +6004,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MI-12",
       "seat_long": "Michigan's 12th District",
       "ballotpedia_url": "https://ballotpedia.org/Michigan%27s_12th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Lori Trahan",
@@ -5716,7 +6023,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MA-03",
       "seat_long": "Massachusetts's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Massachusetts%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-09-01"
     },
     {
       "name": "Lauren Underwood",
@@ -5734,7 +6042,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IL-14",
       "seat_long": "Illinois's 14th District",
       "ballotpedia_url": "https://ballotpedia.org/Illinois%27s_14th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jefferson Van Drew",
@@ -5752,7 +6061,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NJ-02",
       "seat_long": "New Jersey's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/New_Jersey%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Mark Kelly",
@@ -5772,7 +6082,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Arizona,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Kweisi Mfume",
@@ -5790,7 +6101,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MD-07",
       "seat_long": "Maryland's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/Maryland%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Thomas P. Tiffany",
@@ -5808,7 +6120,8 @@ window.CONGRESS_DATA = {
       "seat_label": "WI-07",
       "seat_long": "Wisconsin's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/Wisconsin%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "Jake Auchincloss",
@@ -5826,7 +6139,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MA-04",
       "seat_long": "Massachusetts's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Massachusetts%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-09-01"
     },
     {
       "name": "Cliff Bentz",
@@ -5844,7 +6158,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OR-02",
       "seat_long": "Oregon's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Oregon%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Stephanie I. Bice",
@@ -5862,7 +6177,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OK-05",
       "seat_long": "Oklahoma's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Oklahoma%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Lauren Boebert",
@@ -5880,7 +6196,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CO-04",
       "seat_long": "Colorado's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Colorado%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Shontel M. Brown",
@@ -5898,7 +6215,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OH-11",
       "seat_long": "Ohio's 11th District",
       "ballotpedia_url": "https://ballotpedia.org/Ohio%27s_11th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Kat Cammack",
@@ -5916,7 +6234,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-03",
       "seat_long": "Florida's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Mike Carey",
@@ -5934,7 +6253,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OH-15",
       "seat_long": "Ohio's 15th District",
       "ballotpedia_url": "https://ballotpedia.org/Ohio%27s_15th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Troy A. Carter",
@@ -5952,7 +6272,8 @@ window.CONGRESS_DATA = {
       "seat_label": "LA-02",
       "seat_long": "Louisiana's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Louisiana%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Andrew S. Clyde",
@@ -5970,7 +6291,8 @@ window.CONGRESS_DATA = {
       "seat_label": "GA-09",
       "seat_long": "Georgia's 9th District",
       "ballotpedia_url": "https://ballotpedia.org/Georgia%27s_9th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Byron Donalds",
@@ -5988,7 +6310,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-19",
       "seat_long": "Florida's 19th District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_19th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Jake Ellzey",
@@ -6006,7 +6329,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-06",
       "seat_long": "Texas's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Pat Fallon",
@@ -6024,7 +6348,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-04",
       "seat_long": "Texas's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Randy Feenstra",
@@ -6042,7 +6367,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IA-04",
       "seat_long": "Iowa's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Iowa%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Michelle Fischbach",
@@ -6060,7 +6386,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MN-07",
       "seat_long": "Minnesota's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/Minnesota%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "Scott Fitzgerald",
@@ -6078,7 +6405,8 @@ window.CONGRESS_DATA = {
       "seat_label": "WI-05",
       "seat_long": "Wisconsin's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Wisconsin%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "Scott Franklin",
@@ -6096,7 +6424,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-18",
       "seat_long": "Florida's 18th District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_18th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Andrew R. Garbarino",
@@ -6114,7 +6443,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-02",
       "seat_long": "New York's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Carlos A. Gimenez",
@@ -6132,7 +6462,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-28",
       "seat_long": "Florida's 28th District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_28th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Bill Hagerty",
@@ -6152,7 +6483,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Tennessee,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": "2026-08-06"
     },
     {
       "name": "Diana Harshbarger",
@@ -6170,7 +6502,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TN-01",
       "seat_long": "Tennessee's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Tennessee%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-06"
     },
     {
       "name": "John W. Hickenlooper",
@@ -6190,7 +6523,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Colorado,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Ashley Hinson",
@@ -6208,7 +6542,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IA-02",
       "seat_long": "Iowa's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Iowa%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Darrell Issa",
@@ -6226,7 +6561,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-48",
       "seat_long": "California's 48th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_48th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Ronny Jackson",
@@ -6244,7 +6580,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-13",
       "seat_long": "Texas's 13th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_13th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Sara Jacobs",
@@ -6262,7 +6599,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-51",
       "seat_long": "California's 51st District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_51st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Young Kim",
@@ -6280,7 +6618,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-40",
       "seat_long": "California's 40th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_40th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Teresa Leger Fernandez",
@@ -6298,7 +6637,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NM-03",
       "seat_long": "New Mexico's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/New_Mexico%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Julia Letlow",
@@ -6316,7 +6656,8 @@ window.CONGRESS_DATA = {
       "seat_label": "LA-05",
       "seat_long": "Louisiana's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Louisiana%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Cynthia M. Lummis",
@@ -6336,7 +6677,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Wyoming,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Nancy Mace",
@@ -6354,7 +6696,8 @@ window.CONGRESS_DATA = {
       "seat_label": "SC-01",
       "seat_long": "South Carolina's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/South_Carolina%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Nicole Malliotakis",
@@ -6372,7 +6715,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-11",
       "seat_long": "New York's 11th District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_11th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Tracey Mann",
@@ -6390,7 +6734,8 @@ window.CONGRESS_DATA = {
       "seat_label": "KS-01",
       "seat_long": "Kansas's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Kansas%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Lisa C. McClain",
@@ -6408,7 +6753,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MI-09",
       "seat_long": "Michigan's 9th District",
       "ballotpedia_url": "https://ballotpedia.org/Michigan%27s_9th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Mary E. Miller",
@@ -6426,7 +6772,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IL-15",
       "seat_long": "Illinois's 15th District",
       "ballotpedia_url": "https://ballotpedia.org/Illinois%27s_15th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Mariannette Miller-Meeks",
@@ -6444,7 +6791,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IA-01",
       "seat_long": "Iowa's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Iowa%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Barry Moore",
@@ -6462,7 +6810,8 @@ window.CONGRESS_DATA = {
       "seat_label": "AL-01",
       "seat_long": "Alabama's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Alabama%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Blake D. Moore",
@@ -6480,7 +6829,8 @@ window.CONGRESS_DATA = {
       "seat_label": "UT-01",
       "seat_long": "Utah's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Utah%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Frank J. Mrvan",
@@ -6498,7 +6848,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IN-01",
       "seat_long": "Indiana's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Indiana%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Troy E. Nehls",
@@ -6516,7 +6867,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-22",
       "seat_long": "Texas's 22nd District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_22nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jay Obernolte",
@@ -6534,7 +6886,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-23",
       "seat_long": "California's 23rd District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_23rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jon Ossoff",
@@ -6554,7 +6907,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Georgia,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Burgess Owens",
@@ -6572,7 +6926,8 @@ window.CONGRESS_DATA = {
       "seat_label": "UT-04",
       "seat_long": "Utah's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Utah%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Alex Padilla",
@@ -6592,7 +6947,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_California,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "August Pfluger",
@@ -6610,7 +6966,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-11",
       "seat_long": "Texas's 11th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_11th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Deborah K. Ross",
@@ -6628,7 +6985,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NC-02",
       "seat_long": "North Carolina's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/North_Carolina%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Maria Elvira Salazar",
@@ -6646,7 +7004,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-27",
       "seat_long": "Florida's 27th District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_27th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Pete Sessions",
@@ -6664,7 +7023,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-17",
       "seat_long": "Texas's 17th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_17th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Victoria Spartz",
@@ -6682,7 +7042,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IN-05",
       "seat_long": "Indiana's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Indiana%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Melanie A. Stansbury",
@@ -6700,7 +7061,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NM-01",
       "seat_long": "New Mexico's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/New_Mexico%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Marilyn Strickland",
@@ -6718,7 +7080,8 @@ window.CONGRESS_DATA = {
       "seat_label": "WA-10",
       "seat_long": "Washington's 10th District",
       "ballotpedia_url": "https://ballotpedia.org/Washington%27s_10th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Claudia Tenney",
@@ -6736,7 +7099,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-24",
       "seat_long": "New York's 24th District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_24th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Ritchie Torres",
@@ -6754,7 +7118,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-15",
       "seat_long": "New York's 15th District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_15th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Tommy Tuberville",
@@ -6774,7 +7139,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Alabama,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "David G. Valadao",
@@ -6792,7 +7158,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-22",
       "seat_long": "California's 22nd District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_22nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Beth Van Duyne",
@@ -6810,7 +7177,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-24",
       "seat_long": "Texas's 24th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_24th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Raphael G. Warnock",
@@ -6830,7 +7198,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Georgia,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Nikema Williams",
@@ -6848,7 +7217,8 @@ window.CONGRESS_DATA = {
       "seat_label": "GA-05",
       "seat_long": "Georgia's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Georgia%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Brad Finstad",
@@ -6866,7 +7236,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MN-01",
       "seat_long": "Minnesota's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Minnesota%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "Mike Flood",
@@ -6884,7 +7255,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NE-01",
       "seat_long": "Nebraska's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Nebraska%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Patrick Ryan",
@@ -6902,7 +7274,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-18",
       "seat_long": "New York's 18th District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_18th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Rudy Yakym III",
@@ -6920,7 +7293,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IN-02",
       "seat_long": "Indiana's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Indiana%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Mark Alford",
@@ -6938,7 +7312,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MO-04",
       "seat_long": "Missouri's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Missouri%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Gabe Amo",
@@ -6956,7 +7331,8 @@ window.CONGRESS_DATA = {
       "seat_label": "RI-01",
       "seat_long": "Rhode Island's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Rhode_Island%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-09-09"
     },
     {
       "name": "Becca Balint",
@@ -6974,7 +7350,8 @@ window.CONGRESS_DATA = {
       "seat_label": "VT-AL",
       "seat_long": "Vermont At-Large",
       "ballotpedia_url": "https://ballotpedia.org/Vermont%27s_At-Large_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "Aaron Bean",
@@ -6992,7 +7369,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-04",
       "seat_long": "Florida's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Josh Brecheen",
@@ -7010,7 +7388,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OK-02",
       "seat_long": "Oklahoma's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Oklahoma%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Katie Boyd Britt",
@@ -7030,7 +7409,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Alabama,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Nikki Budzinski",
@@ -7048,7 +7428,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IL-13",
       "seat_long": "Illinois's 13th District",
       "ballotpedia_url": "https://ballotpedia.org/Illinois%27s_13th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Eric Burlison",
@@ -7066,7 +7447,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MO-07",
       "seat_long": "Missouri's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/Missouri%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Greg Casar",
@@ -7084,7 +7466,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-35",
       "seat_long": "Texas's 35th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_35th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Juan Ciscomani",
@@ -7102,7 +7485,8 @@ window.CONGRESS_DATA = {
       "seat_label": "AZ-06",
       "seat_long": "Arizona's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/Arizona%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-07-21"
     },
     {
       "name": "Mike Collins",
@@ -7120,7 +7504,8 @@ window.CONGRESS_DATA = {
       "seat_label": "GA-10",
       "seat_long": "Georgia's 10th District",
       "ballotpedia_url": "https://ballotpedia.org/Georgia%27s_10th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Elijah Crane",
@@ -7138,7 +7523,8 @@ window.CONGRESS_DATA = {
       "seat_label": "AZ-02",
       "seat_long": "Arizona's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Arizona%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-07-21"
     },
     {
       "name": "Jasmine Crockett",
@@ -7156,7 +7542,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-30",
       "seat_long": "Texas's 30th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_30th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Donald G. Davis",
@@ -7174,7 +7561,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NC-01",
       "seat_long": "North Carolina's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/North_Carolina%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Monica De La Cruz",
@@ -7192,7 +7580,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-15",
       "seat_long": "Texas's 15th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_15th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Christopher R. Deluzio",
@@ -7210,7 +7599,8 @@ window.CONGRESS_DATA = {
       "seat_label": "PA-17",
       "seat_long": "Pennsylvania's 17th District",
       "ballotpedia_url": "https://ballotpedia.org/Pennsylvania%27s_17th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Chuck Edwards",
@@ -7228,7 +7618,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NC-11",
       "seat_long": "North Carolina's 11th District",
       "ballotpedia_url": "https://ballotpedia.org/North_Carolina%27s_11th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Mike Ezell",
@@ -7246,7 +7637,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MS-04",
       "seat_long": "Mississippi's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Mississippi%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "John Fetterman",
@@ -7266,7 +7658,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Pennsylvania,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Valerie P. Foushee",
@@ -7284,7 +7677,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NC-04",
       "seat_long": "North Carolina's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/North_Carolina%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Maxwell Frost",
@@ -7302,7 +7696,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-10",
       "seat_long": "Florida's 10th District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_10th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Russell Fry",
@@ -7320,7 +7715,8 @@ window.CONGRESS_DATA = {
       "seat_label": "SC-07",
       "seat_long": "South Carolina's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/South_Carolina%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Robert Garcia",
@@ -7338,7 +7734,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-42",
       "seat_long": "California's 42nd District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_42nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Marie Gluesenkamp Perez",
@@ -7356,7 +7753,8 @@ window.CONGRESS_DATA = {
       "seat_label": "WA-03",
       "seat_long": "Washington's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Washington%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Daniel S. Goldman",
@@ -7374,7 +7772,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-10",
       "seat_long": "New York's 10th District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_10th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Harriet M. Hageman",
@@ -7392,7 +7791,8 @@ window.CONGRESS_DATA = {
       "seat_label": "WY-AL",
       "seat_long": "Wyoming At-Large",
       "ballotpedia_url": "https://ballotpedia.org/Wyoming%27s_At-Large_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Erin Houchin",
@@ -7410,7 +7810,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IN-09",
       "seat_long": "Indiana's 9th District",
       "ballotpedia_url": "https://ballotpedia.org/Indiana%27s_9th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Val T. Hoyle",
@@ -7428,7 +7829,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OR-04",
       "seat_long": "Oregon's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Oregon%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Wesley Hunt",
@@ -7446,7 +7848,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-38",
       "seat_long": "Texas's 38th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_38th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Glenn Ivey",
@@ -7464,7 +7867,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MD-04",
       "seat_long": "Maryland's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Maryland%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jonathan L. Jackson",
@@ -7482,7 +7886,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IL-01",
       "seat_long": "Illinois's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Illinois%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "John James",
@@ -7500,7 +7905,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MI-10",
       "seat_long": "Michigan's 10th District",
       "ballotpedia_url": "https://ballotpedia.org/Michigan%27s_10th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Sydney Kamlager-Dove",
@@ -7518,7 +7924,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-37",
       "seat_long": "California's 37th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_37th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Thomas H. Kean, Jr.",
@@ -7536,7 +7943,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NJ-07",
       "seat_long": "New Jersey's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/New_Jersey%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jennifer A. Kiggans",
@@ -7554,7 +7962,8 @@ window.CONGRESS_DATA = {
       "seat_label": "VA-02",
       "seat_long": "Virginia's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Virginia%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Kevin Kiley",
@@ -7572,7 +7981,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-03",
       "seat_long": "California's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Nick LaLota",
@@ -7590,7 +8000,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-01",
       "seat_long": "New York's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Greg Landsman",
@@ -7608,7 +8019,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OH-01",
       "seat_long": "Ohio's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Ohio%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Nicholas A. Langworthy",
@@ -7626,7 +8038,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-23",
       "seat_long": "New York's 23rd District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_23rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Michael Lawler",
@@ -7644,7 +8057,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-17",
       "seat_long": "New York's 17th District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_17th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Laurel M. Lee",
@@ -7662,7 +8076,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-15",
       "seat_long": "Florida's 15th District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_15th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Summer L. Lee",
@@ -7680,7 +8095,8 @@ window.CONGRESS_DATA = {
       "seat_label": "PA-12",
       "seat_long": "Pennsylvania's 12th District",
       "ballotpedia_url": "https://ballotpedia.org/Pennsylvania%27s_12th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Anna Paulina Luna",
@@ -7698,7 +8114,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-13",
       "seat_long": "Florida's 13th District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_13th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Morgan Luttrell",
@@ -7716,7 +8133,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-08",
       "seat_long": "Texas's 8th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_8th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Seth Magaziner",
@@ -7734,7 +8152,8 @@ window.CONGRESS_DATA = {
       "seat_label": "RI-02",
       "seat_long": "Rhode Island's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Rhode_Island%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-09-09"
     },
     {
       "name": "Celeste Maloy",
@@ -7752,7 +8171,8 @@ window.CONGRESS_DATA = {
       "seat_label": "UT-02",
       "seat_long": "Utah's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Utah%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jennifer L. McClellan",
@@ -7770,7 +8190,8 @@ window.CONGRESS_DATA = {
       "seat_label": "VA-04",
       "seat_long": "Virginia's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/Virginia%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Richard McCormick",
@@ -7788,7 +8209,8 @@ window.CONGRESS_DATA = {
       "seat_label": "GA-07",
       "seat_long": "Georgia's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/Georgia%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Morgan McGarvey",
@@ -7806,7 +8228,8 @@ window.CONGRESS_DATA = {
       "seat_label": "KY-03",
       "seat_long": "Kentucky's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Kentucky%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Robert Menendez",
@@ -7824,7 +8247,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NJ-08",
       "seat_long": "New Jersey's 8th District",
       "ballotpedia_url": "https://ballotpedia.org/New_Jersey%27s_8th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Max L. Miller",
@@ -7842,7 +8266,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OH-07",
       "seat_long": "Ohio's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/Ohio%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Cory Mills",
@@ -7860,7 +8285,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-07",
       "seat_long": "Florida's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Nathaniel Moran",
@@ -7878,7 +8304,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-01",
       "seat_long": "Texas's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jared Moskowitz",
@@ -7896,7 +8323,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-23",
       "seat_long": "Florida's 23rd District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_23rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Kevin Mullin",
@@ -7914,7 +8342,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-15",
       "seat_long": "California's 15th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_15th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Zachary Nunn",
@@ -7932,7 +8361,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IA-03",
       "seat_long": "Iowa's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Iowa%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Andrew Ogles",
@@ -7950,7 +8380,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TN-05",
       "seat_long": "Tennessee's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Tennessee%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-06"
     },
     {
       "name": "Brittany Pettersen",
@@ -7968,7 +8399,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CO-07",
       "seat_long": "Colorado's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/Colorado%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Delia C. Ramirez",
@@ -7986,7 +8418,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IL-03",
       "seat_long": "Illinois's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Illinois%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Pete Ricketts",
@@ -8006,7 +8439,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Nebraska,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Andrea Salinas",
@@ -8024,7 +8458,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OR-06",
       "seat_long": "Oregon's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/Oregon%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Eric Schmitt",
@@ -8044,7 +8479,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2028,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Missouri,_2028",
-      "ballotpedia_label": "2028 Senate race on Ballotpedia"
+      "ballotpedia_label": "2028 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Hillary J. Scholten",
@@ -8062,7 +8498,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MI-03",
       "seat_long": "Michigan's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Michigan%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Keith Self",
@@ -8080,7 +8517,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-03",
       "seat_long": "Texas's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Eric Sorensen",
@@ -8098,7 +8536,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IL-17",
       "seat_long": "Illinois's 17th District",
       "ballotpedia_url": "https://ballotpedia.org/Illinois%27s_17th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Dale W. Strong",
@@ -8116,7 +8555,8 @@ window.CONGRESS_DATA = {
       "seat_label": "AL-05",
       "seat_long": "Alabama's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Alabama%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Emilia Strong Sykes",
@@ -8134,7 +8574,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OH-13",
       "seat_long": "Ohio's 13th District",
       "ballotpedia_url": "https://ballotpedia.org/Ohio%27s_13th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Shri Thanedar",
@@ -8152,7 +8593,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MI-13",
       "seat_long": "Michigan's 13th District",
       "ballotpedia_url": "https://ballotpedia.org/Michigan%27s_13th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Jill N. Tokuda",
@@ -8170,7 +8612,8 @@ window.CONGRESS_DATA = {
       "seat_label": "HI-02",
       "seat_long": "Hawaii's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Hawaii%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-08"
     },
     {
       "name": "Derrick Van Orden",
@@ -8188,7 +8631,8 @@ window.CONGRESS_DATA = {
       "seat_label": "WI-03",
       "seat_long": "Wisconsin's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Wisconsin%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "Gabe Vasquez",
@@ -8206,7 +8650,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NM-02",
       "seat_long": "New Mexico's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/New_Mexico%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Ryan K. Zinke",
@@ -8224,7 +8669,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MT-01",
       "seat_long": "Montana's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Montana%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Vince Fong",
@@ -8242,7 +8688,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-20",
       "seat_long": "California's 20th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_20th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Timothy M. Kennedy",
@@ -8260,7 +8707,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-26",
       "seat_long": "New York's 26th District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_26th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "LaMonica McIver",
@@ -8278,7 +8726,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NJ-10",
       "seat_long": "New Jersey's 10th District",
       "ballotpedia_url": "https://ballotpedia.org/New_Jersey%27s_10th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Michael A. Rulli",
@@ -8296,7 +8745,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OH-06",
       "seat_long": "Ohio's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/Ohio%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Thomas R. Suozzi",
@@ -8314,7 +8764,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-03",
       "seat_long": "New York's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Tony Wied",
@@ -8332,7 +8783,8 @@ window.CONGRESS_DATA = {
       "seat_label": "WI-08",
       "seat_long": "Wisconsin's 8th District",
       "ballotpedia_url": "https://ballotpedia.org/Wisconsin%27s_8th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "Angela D. Alsobrooks",
@@ -8352,7 +8804,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Maryland,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Yassamin Ansari",
@@ -8370,7 +8823,8 @@ window.CONGRESS_DATA = {
       "seat_label": "AZ-03",
       "seat_long": "Arizona's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Arizona%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-07-21"
     },
     {
       "name": "Tom Barrett",
@@ -8388,7 +8842,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MI-07",
       "seat_long": "Michigan's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/Michigan%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Michael Baumgartner",
@@ -8406,7 +8861,8 @@ window.CONGRESS_DATA = {
       "seat_label": "WA-05",
       "seat_long": "Washington's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Washington%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Nicholas J. Begich III",
@@ -8424,7 +8880,8 @@ window.CONGRESS_DATA = {
       "seat_label": "AK-AL",
       "seat_long": "Alaska At-Large",
       "ballotpedia_url": "https://ballotpedia.org/Alaska%27s_At-Large_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Wesley Bell",
@@ -8442,7 +8899,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MO-01",
       "seat_long": "Missouri's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Missouri%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Sheri Biggs",
@@ -8460,7 +8918,8 @@ window.CONGRESS_DATA = {
       "seat_label": "SC-03",
       "seat_long": "South Carolina's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/South_Carolina%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Robert P. Bresnahan, Jr.",
@@ -8478,7 +8937,8 @@ window.CONGRESS_DATA = {
       "seat_label": "PA-08",
       "seat_long": "Pennsylvania's 8th District",
       "ballotpedia_url": "https://ballotpedia.org/Pennsylvania%27s_8th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Janelle S. Bynum",
@@ -8496,7 +8956,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OR-05",
       "seat_long": "Oregon's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Oregon%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Gilbert Ray Cisneros, Jr.",
@@ -8514,7 +8975,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-31",
       "seat_long": "California's 31st District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_31st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Herbert C. Conaway, Jr.",
@@ -8532,7 +8994,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NJ-03",
       "seat_long": "New Jersey's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/New_Jersey%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jeff Crank",
@@ -8550,7 +9013,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CO-05",
       "seat_long": "Colorado's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Colorado%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Maxine Dexter",
@@ -8568,7 +9032,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OR-03",
       "seat_long": "Oregon's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Oregon%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Troy Downing",
@@ -8586,7 +9051,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MT-02",
       "seat_long": "Montana's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Montana%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Sarah Elfreth",
@@ -8604,7 +9070,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MD-03",
       "seat_long": "Maryland's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Maryland%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Gabe Evans",
@@ -8622,7 +9089,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CO-08",
       "seat_long": "Colorado's 8th District",
       "ballotpedia_url": "https://ballotpedia.org/Colorado%27s_8th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Julie Fedorchak",
@@ -8640,7 +9108,8 @@ window.CONGRESS_DATA = {
       "seat_label": "ND-AL",
       "seat_long": "North Dakota At-Large",
       "ballotpedia_url": "https://ballotpedia.org/North_Dakota%27s_At-Large_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Cleo Fields",
@@ -8658,7 +9127,8 @@ window.CONGRESS_DATA = {
       "seat_label": "LA-06",
       "seat_long": "Louisiana's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/Louisiana%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Shomari Figures",
@@ -8676,7 +9146,8 @@ window.CONGRESS_DATA = {
       "seat_label": "AL-02",
       "seat_long": "Alabama's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Alabama%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Randy Fine",
@@ -8694,7 +9165,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-06",
       "seat_long": "Florida's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Laura Friedman",
@@ -8712,7 +9184,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-30",
       "seat_long": "California's 30th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_30th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Brandon Gill",
@@ -8730,7 +9203,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-26",
       "seat_long": "Texas's 26th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_26th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Laura Gillen",
@@ -8748,7 +9222,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-04",
       "seat_long": "New York's 4th District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_4th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Craig A. Goldman",
@@ -8766,7 +9241,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-12",
       "seat_long": "Texas's 12th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_12th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Maggie Goodlander",
@@ -8784,7 +9260,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NH-02",
       "seat_long": "New Hampshire's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/New_Hampshire%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-09-08"
     },
     {
       "name": "Adam Gray",
@@ -8802,7 +9279,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-13",
       "seat_long": "California's 13th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_13th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Adelita S. Grijalva",
@@ -8820,7 +9298,8 @@ window.CONGRESS_DATA = {
       "seat_label": "AZ-07",
       "seat_long": "Arizona's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/Arizona%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-07-21"
     },
     {
       "name": "Abraham J. Hamadeh",
@@ -8838,7 +9317,8 @@ window.CONGRESS_DATA = {
       "seat_label": "AZ-08",
       "seat_long": "Arizona's 8th District",
       "ballotpedia_url": "https://ballotpedia.org/Arizona%27s_8th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-07-21"
     },
     {
       "name": "Mike Haridopolos",
@@ -8856,7 +9336,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-08",
       "seat_long": "Florida's 8th District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_8th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Pat Harrigan",
@@ -8874,7 +9355,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NC-10",
       "seat_long": "North Carolina's 10th District",
       "ballotpedia_url": "https://ballotpedia.org/North_Carolina%27s_10th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Mark Harris",
@@ -8892,7 +9374,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NC-08",
       "seat_long": "North Carolina's 8th District",
       "ballotpedia_url": "https://ballotpedia.org/North_Carolina%27s_8th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jeff Hurd",
@@ -8910,7 +9393,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CO-03",
       "seat_long": "Colorado's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Colorado%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jon Husted",
@@ -8930,7 +9414,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2025,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Ohio,_2025",
-      "ballotpedia_label": "2025 Senate race on Ballotpedia"
+      "ballotpedia_label": "2025 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Brian Jack",
@@ -8948,7 +9433,8 @@ window.CONGRESS_DATA = {
       "seat_label": "GA-03",
       "seat_long": "Georgia's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Georgia%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Julie Johnson",
@@ -8966,7 +9452,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-32",
       "seat_long": "Texas's 32nd District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_32nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "James C. Justice",
@@ -8986,7 +9473,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_West_Virginia,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Mike Kennedy",
@@ -9004,7 +9492,8 @@ window.CONGRESS_DATA = {
       "seat_label": "UT-03",
       "seat_long": "Utah's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Utah%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Brad Knott",
@@ -9022,7 +9511,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NC-13",
       "seat_long": "North Carolina's 13th District",
       "ballotpedia_url": "https://ballotpedia.org/North_Carolina%27s_13th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "George Latimer",
@@ -9040,7 +9530,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-16",
       "seat_long": "New York's 16th District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_16th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Sam T. Liccardo",
@@ -9058,7 +9549,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-16",
       "seat_long": "California's 16th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_16th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Ryan Mackenzie",
@@ -9076,7 +9568,8 @@ window.CONGRESS_DATA = {
       "seat_label": "PA-07",
       "seat_long": "Pennsylvania's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/Pennsylvania%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "John W. Mannion",
@@ -9094,7 +9587,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-22",
       "seat_long": "New York's 22nd District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_22nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Sarah McBride",
@@ -9112,7 +9606,8 @@ window.CONGRESS_DATA = {
       "seat_label": "DE-AL",
       "seat_long": "Delaware At-Large",
       "ballotpedia_url": "https://ballotpedia.org/Delaware%27s_At-Large_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-09-15"
     },
     {
       "name": "April McClain Delaney",
@@ -9130,7 +9625,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MD-06",
       "seat_long": "Maryland's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/Maryland%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "David McCormick",
@@ -9150,7 +9646,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Pennsylvania,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Kristen McDonald Rivet",
@@ -9168,7 +9665,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MI-08",
       "seat_long": "Michigan's 8th District",
       "ballotpedia_url": "https://ballotpedia.org/Michigan%27s_8th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Addison P. McDowell",
@@ -9186,7 +9684,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NC-06",
       "seat_long": "North Carolina's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/North_Carolina%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "John J. McGuire III",
@@ -9204,7 +9703,8 @@ window.CONGRESS_DATA = {
       "seat_label": "VA-05",
       "seat_long": "Virginia's 5th District",
       "ballotpedia_url": "https://ballotpedia.org/Virginia%27s_5th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Mark B. Messmer",
@@ -9222,7 +9722,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IN-08",
       "seat_long": "Indiana's 8th District",
       "ballotpedia_url": "https://ballotpedia.org/Indiana%27s_8th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Dave Min",
@@ -9240,7 +9741,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-47",
       "seat_long": "California's 47th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_47th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Ashley Moody",
@@ -9260,7 +9762,8 @@ window.CONGRESS_DATA = {
       "senate_class": 3,
       "next_election": 2025,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Florida,_2025",
-      "ballotpedia_label": "2025 Senate race on Ballotpedia"
+      "ballotpedia_label": "2025 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Tim Moore",
@@ -9278,7 +9781,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NC-14",
       "seat_long": "North Carolina's 14th District",
       "ballotpedia_url": "https://ballotpedia.org/North_Carolina%27s_14th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Riley M. Moore",
@@ -9296,7 +9800,8 @@ window.CONGRESS_DATA = {
       "seat_label": "WV-02",
       "seat_long": "West Virginia's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/West_Virginia%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Bernie Moreno",
@@ -9316,7 +9821,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Ohio,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Kelly Morrison",
@@ -9334,7 +9840,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MN-03",
       "seat_long": "Minnesota's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Minnesota%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-11"
     },
     {
       "name": "Johnny Olszewski, Jr.",
@@ -9352,7 +9859,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MD-02",
       "seat_long": "Maryland's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Maryland%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Robert F. Onder, Jr.",
@@ -9370,7 +9878,8 @@ window.CONGRESS_DATA = {
       "seat_label": "MO-03",
       "seat_long": "Missouri's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Missouri%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Jimmy Patronis",
@@ -9388,7 +9897,8 @@ window.CONGRESS_DATA = {
       "seat_label": "FL-01",
       "seat_long": "Florida's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/Florida%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-18"
     },
     {
       "name": "Nellie Pou",
@@ -9406,7 +9916,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NJ-09",
       "seat_long": "New Jersey's 9th District",
       "ballotpedia_url": "https://ballotpedia.org/New_Jersey%27s_9th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Emily Randall",
@@ -9424,7 +9935,8 @@ window.CONGRESS_DATA = {
       "seat_label": "WA-06",
       "seat_long": "Washington's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/Washington%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Josh Riley",
@@ -9442,7 +9954,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NY-19",
       "seat_long": "New York's 19th District",
       "ballotpedia_url": "https://ballotpedia.org/New_York%27s_19th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Luz M. Rivas",
@@ -9460,7 +9973,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-29",
       "seat_long": "California's 29th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_29th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Derek Schmidt",
@@ -9478,7 +9992,8 @@ window.CONGRESS_DATA = {
       "seat_label": "KS-02",
       "seat_long": "Kansas's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Kansas%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "Tim Sheehy",
@@ -9498,7 +10013,8 @@ window.CONGRESS_DATA = {
       "senate_class": 1,
       "next_election": 2030,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Montana,_2030",
-      "ballotpedia_label": "2030 Senate race on Ballotpedia"
+      "ballotpedia_label": "2030 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Jefferson Shreve",
@@ -9516,7 +10032,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IN-06",
       "seat_long": "Indiana's 6th District",
       "ballotpedia_url": "https://ballotpedia.org/Indiana%27s_6th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Lateefah Simon",
@@ -9534,7 +10051,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-12",
       "seat_long": "California's 12th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_12th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Marlin A. Stutzman",
@@ -9552,7 +10070,8 @@ window.CONGRESS_DATA = {
       "seat_label": "IN-03",
       "seat_long": "Indiana's 3rd District",
       "ballotpedia_url": "https://ballotpedia.org/Indiana%27s_3rd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Suhas Subramanyam",
@@ -9570,7 +10089,8 @@ window.CONGRESS_DATA = {
       "seat_label": "VA-10",
       "seat_long": "Virginia's 10th District",
       "ballotpedia_url": "https://ballotpedia.org/Virginia%27s_10th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "David J. Taylor",
@@ -9588,7 +10108,8 @@ window.CONGRESS_DATA = {
       "seat_label": "OH-02",
       "seat_long": "Ohio's 2nd District",
       "ballotpedia_url": "https://ballotpedia.org/Ohio%27s_2nd_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Derek Tran",
@@ -9606,7 +10127,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-45",
       "seat_long": "California's 45th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_45th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Matt Van Epps",
@@ -9624,7 +10146,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TN-07",
       "seat_long": "Tennessee's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/Tennessee%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-06"
     },
     {
       "name": "Eugene Simon Vindman",
@@ -9642,7 +10165,8 @@ window.CONGRESS_DATA = {
       "seat_label": "VA-07",
       "seat_long": "Virginia's 7th District",
       "ballotpedia_url": "https://ballotpedia.org/Virginia%27s_7th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "James R. Walkinshaw",
@@ -9660,7 +10184,8 @@ window.CONGRESS_DATA = {
       "seat_label": "VA-11",
       "seat_long": "Virginia's 11th District",
       "ballotpedia_url": "https://ballotpedia.org/Virginia%27s_11th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": "2026-08-04"
     },
     {
       "name": "George Whitesides",
@@ -9678,7 +10203,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-27",
       "seat_long": "California's 27th District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_27th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Alan Armstrong",
@@ -9698,7 +10224,8 @@ window.CONGRESS_DATA = {
       "senate_class": 2,
       "next_election": 2026,
       "ballotpedia_url": "https://ballotpedia.org/United_States_Senate_election_in_Oklahoma,_2026",
-      "ballotpedia_label": "2026 Senate race on Ballotpedia"
+      "ballotpedia_label": "2026 Senate race on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Clay Fuller",
@@ -9716,7 +10243,8 @@ window.CONGRESS_DATA = {
       "seat_label": "GA-14",
       "seat_long": "Georgia's 14th District",
       "ballotpedia_url": "https://ballotpedia.org/Georgia%27s_14th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "James Gallagher",
@@ -9734,7 +10262,8 @@ window.CONGRESS_DATA = {
       "seat_label": "CA-01",
       "seat_long": "California's 1st District",
       "ballotpedia_url": "https://ballotpedia.org/California%27s_1st_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Analilia Mejia",
@@ -9752,7 +10281,8 @@ window.CONGRESS_DATA = {
       "seat_label": "NJ-11",
       "seat_long": "New Jersey's 11th District",
       "ballotpedia_url": "https://ballotpedia.org/New_Jersey%27s_11th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     },
     {
       "name": "Christian D. Menefee",
@@ -9770,7 +10300,8 @@ window.CONGRESS_DATA = {
       "seat_label": "TX-18",
       "seat_long": "Texas's 18th District",
       "ballotpedia_url": "https://ballotpedia.org/Texas%27s_18th_Congressional_District",
-      "ballotpedia_label": "District on Ballotpedia"
+      "ballotpedia_label": "District on Ballotpedia",
+      "next_primary": null
     }
   ]
 };
