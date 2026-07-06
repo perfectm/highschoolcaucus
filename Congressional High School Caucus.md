@@ -5,8 +5,8 @@ status: active
 category: dev
 github: https://github.com/perfectm/highschoolcaucus
 tech: [HTML, CSS, JavaScript, Python]
-hosted:
-last_worked: 2026-07-01
+hosted: Cloudflare Workers (static assets)
+last_worked: 2026-07-06
 ---
 
 # Congressional High School Caucus
@@ -40,16 +40,17 @@ Two moving parts: a data build step and a fully static front end.
 - **Frontend**: Vanilla HTML / CSS / JavaScript (no framework, no dependencies)
 - **Data pipeline**: Python 3 standard library (`urllib`, `json`) via `generate_data.py`
 - **Data source**: @unitedstates/congress-legislators (public domain); primary dates from NCSL
-- **Deployment**: Cloudflare Pages (static, auto-deploys on push to `main`, output dir `site`), with a custom domain. Growth path: add serverless Functions + a D1 database on the same platform if dynamic features are needed later. `site/_headers` sets basic security headers.
+- **Deployment**: Cloudflare Workers static assets (`npx wrangler deploy`, auto-deploys on push to `main`, output dir `site`). Live at https://highschoolcaucus.highschoolcaucus.workers.dev; custom domain pending. Growth path: add serverless Functions + a D1 database in the same project if dynamic features are needed later. `site/_headers` sets basic security headers.
 
 ## Current Status
 
-**Active**. Built July 1, 2026. Fully functional locally: data generates correctly (531 members, DeLauro CT-03 since 1991 verified) and the front end renders/filters correctly across scenarios. Pushed to GitHub ([perfectm/highschoolcaucus](https://github.com/perfectm/highschoolcaucus)); not yet deployed to a host.
+**Active and live**. Built July 1, 2026; deployed July 6, 2026. Data generates correctly (531 members, DeLauro CT-03 since 1991 verified) and the front end renders/filters correctly across scenarios. Source on GitHub ([perfectm/highschoolcaucus](https://github.com/perfectm/highschoolcaucus)); deployed on Cloudflare Workers and live at https://highschoolcaucus.highschoolcaucus.workers.dev (verified in production: all assets 200, security headers applied). Custom domain still to be attached.
 
 ## Next Steps
 
 - [x] Create a GitHub repo and push
-- [ ] Deploy to Cloudflare Pages (connect the repo, output dir `site`) with a custom domain (e.g. highschoolcaucus.com)
+- [x] Deploy to Cloudflare (Workers static assets); live at the workers.dev URL, auto-deploys on push
+- [ ] Register a custom domain (e.g. highschoolcaucus.com) and attach it in the Worker's Domains and Routes
 - [ ] Spot-check a sample of Ballotpedia links in a browser (their bot-challenge returns 202 to scripts, so links can't be status-checked via curl)
 - [ ] Verify the 2026 primary dates against state election offices; add later-cycle dates when set
 - [ ] Consider a "regenerate on a schedule" cron so the data stays current
